@@ -34,7 +34,7 @@ git clone https://github.com/Moha31170/TP4
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate       # Windows
+.venv\Scripts\activate      
 ```
 
 ### 3. Installer les dépendances
